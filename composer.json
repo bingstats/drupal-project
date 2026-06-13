@@ -23,7 +23,7 @@
     ],
     "require": {
         "composer/installers": "^2.3",
-        "cweagans/composer-patches": "*",
+        "cweagans/composer-patches": "^2.0",
         "drupal/admin_toolbar": "^3.6",
         "drupal/ai": "^1.3",
         "drupal/autocomplete_deluxe": "^2.1",
@@ -32,10 +32,10 @@
         "drupal/backup_migrate": "^5.1",
         "drupal/canvas": "^1.4",
         "drupal/charts": "^5.1",
+        "drupal/clipboardjs": "^2.1@RC",
         "drupal/ckeditor5_paste_filter": "^1.1",
         "drupal/ckeditor5_template": "^1.0",
         "drupal/commerce": "^3.3",
-        "drupal/commerce_pricelist": "^2.16",
         "drupal/commerce_shipping": "^3.0",
         "drupal/commerce_stock": "^3.0",
         "drupal/commerce_stripe": "^2.2",
@@ -158,10 +158,8 @@
             "web/themes/custom/{$name}": ["type:drupal-custom-theme"],
             "recipes/{$name}": ["type:drupal-recipe"]
         },
-        "patches": {
-            "drupal/migrate_source_csv": {
-                "Deprecated function: createFromStream()": "patches/league_csv_deprecation_error_fix_3580019.patch"
-            }
+        "composer-patches": {
+            "patches-file": "patches.json"
         }
     }
 }

@@ -1,0 +1,7 @@
+{
+    "patches": {
+        "drupal/migrate_source_csv": {
+            "Deprecated function: createFromStream()": "patches/league_csv_deprecation_error_fix_3580019.patch"
+        }
+    }
+}
