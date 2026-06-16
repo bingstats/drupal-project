@@ -1,17 +1,4 @@
 {
-    "_hash": "5af793ac35f40b74e5ebc8dc14c7924de9730a05be80a260f40adb461cbcdf0a",
-    "patches": {
-        "drupal/migrate_source_csv": [
-            {
-                "package": "drupal/migrate_source_csv",
-                "description": "Deprecated function: createFromStream()",
-                "url": "patches/league_csv_deprecation_error_fix_3580019.patch",
-                "sha256": "fac8d87391126fccea9b793f56048d69cf49a61b6cb79816a42dc64daf422476",
-                "depth": 1,
-                "extra": {
-                    "provenance": "patches-file:patches.json"
-                }
-            }
-        ]
-    }
+    "_hash": "6142bfcb78f54dfbf5247ae5e463f25bdb8fff1890806e2e45aa81a59c211653",
+    "patches": []
 }
